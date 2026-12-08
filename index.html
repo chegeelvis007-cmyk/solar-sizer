@@ -92,9 +92,9 @@ function draw(){
   $('list').append(d)});
  calc();
 }
-function calc(){
+{
  let E=0,P=0,motor=0;
- items.forEach((it,i)=>{const w=num(it.w,0,20000),q=num(it.q,0,500),h=num(it.h,0,24),e=w*q*h;E+=e;P+=w*q;if(it.m&&q)motor=Math.max(motor,w);
+ itfunction calc()ems.forEach((it,i)=>{const w=num(it.w,0,20000),q=num(it.q,0,500),h=num(it.h,0,24),e=w*q*h;E+=e;P+=w*q;if(it.m&&q)motor=Math.max(motor,w);
   document.querySelectorAll('.wh')[i].textContent=fmt(e)+' Wh a day'});
  try{localStorage.setItem('solar',JSON.stringify({items,set:Object.fromEntries(ids.map(i=>[i,$(i).value]))}))}catch(e){}
  if(!E){$('out').innerHTML='<h2>Your system</h2><p>Add an appliance with watts, quantity and hours to see sizes.</p>';$('warn').textContent='';return}
